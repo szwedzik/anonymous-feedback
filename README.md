@@ -17,4 +17,5 @@ Api routes:
 - Next.js
 - Tailwind CSS
 - Drizzle ORM
+- Zod
 - MySQL
